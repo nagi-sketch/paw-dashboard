@@ -76,14 +76,13 @@ window.HP_PAGES = {
       { type: "facts", tag: "plan", title: ["ご利用の|内容", "Details"], rows: [
         { k: ["営業時間", "Hours"], v: ["9:00〜22:00", "9:00–22:00"] },
         { k: ["ご利用時間", "Session"], v: ["2時間|（完全貸切）", "2 hours (private)"] },
-        { k: ["料金", "Price"], v: ["¥9,900", "¥9,900"], n: ["ご宿泊の方・|1枠・税込。|宿泊料金とは|別です。|人数による違いは|準備中です。", "For hotel guests, per session, tax included. Not part of the room rate. Any difference by group size is to be confirmed."] },
-        { k: ["人数", "Group size"], v: ["最大3名", "Up to 3"] },
+        { k: ["料金", "Price"], v: ["¥3,300", "¥3,300"], n: ["ご宿泊の方・|1室2時間・|税込。|人数による|違いは|ありません。|宿泊料金とは|別です。", "For hotel guests, per private 2-hour session, tax included. Same price regardless of group size. Not part of the room rate."] },
+        { k: ["人数", "Group size"], v: ["最大4名", "Up to 4"] },
         { k: ["設備", "Facilities"], s: ["ラウンジ、|シャワー、|脱衣スペース、|トイレ", "Lounge, shower, changing area, toilet"] }
       ], foot: ["※ 料金・|営業時間・|ご利用時間は|予定です。|開業日と|あわせて|確定します。", "Prices, hours and session length are provisional and will be confirmed with the opening date."] },
       { type: "text", title: ["301号室の|サウナとは|別の施設です", "Separate from the sauna in Room 301"], body: ["301号室に|ご宿泊の方は、|お部屋の中の|サウナも|ご利用いただけます。", "Guests in Room 301 also have a sauna inside the room."] },
       { type: "wait", items: [
         ["ご予約のしかた", "How to book"],
-        ["人数による|料金の違い", "Price by number of guests"],
         ["サウナの使い方と|ご注意", "How to use the sauna safely"]
       ] }
     ]
